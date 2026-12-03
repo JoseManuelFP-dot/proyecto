@@ -1,0 +1,43 @@
+:root {
+    --background-color: #fda3a3;
+    --background-color-black: #7c1515;
+    --texto: #fff;
+    --precio: #999;
+}
+body {
+    background-color: var(--background-color);
+    color: var(--texto);
+}
+ul {
+    display: flex;
+    justify-content: space-around;
+    gap: 300px;
+    list-style-type: none;
+}
+a {
+    color: var(--texto);
+    text-decoration: none;
+}
+img {
+    width: 100px;
+}
+.title {
+    display: flex;
+    justify-content: center;
+    }
+.nav {
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+}
+.black {
+    background-color: var(--background-color-black);
+}
+.precio {
+    color: var(--precio);
+}
+.principal {
+    display: flex;
+    justify-content:space-around;
+    padding: 30px;
+}
